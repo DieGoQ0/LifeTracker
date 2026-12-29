@@ -43,7 +43,8 @@
       ],
       "expo-font",
       "expo-notifications",
-      "expo-audio"
+      "expo-audio",
+      "expo-asset"
     ],
     "updates": {
       "url": "https://u.expo.dev/9041b89c-9dcc-4a68-85b7-3fd9038861f9",
